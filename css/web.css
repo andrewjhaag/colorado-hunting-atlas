@@ -3,6 +3,7 @@
 .web span.webonly, .web #help .webonly { display: inline; }
 .web #help .hi:not(.webonly) { display: none; }
 .web .key { display: none; }
+.web #cross { display: none !important; }
 .web #header { left: 12px; top: 12px; padding: 10px 14px; max-width: 470px; border-radius: 10px; }
 .web #title { font-size: 23px; }
 .web #title .ver { font-size: 12px; }
