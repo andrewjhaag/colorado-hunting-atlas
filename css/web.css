@@ -52,3 +52,6 @@
   .web #legend { left: 8px; right: 8px; bottom: 26px; max-width: none; max-height: 38vh; }
   .web #help { display: none; }
 }
+.web a.gpslink { display: block; margin: 2px 0 12px; padding: 8px 12px; background: #2F5D50; color: #fff; border-radius: 8px; text-decoration: none; font: 600 14px 'Segoe UI', Arial, sans-serif; }
+.web a.gpslink span { display: block; font-weight: 400; font-size: 12px; opacity: 0.85; margin-top: 2px; }
+.web a.gpslink:hover { background: #3A7465; }
