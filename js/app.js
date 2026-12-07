@@ -652,7 +652,7 @@
   // Debug hook for testing over the developer connection
   window.HAPP = {
     version: VERSION, map: map, LAY: LAY, store: store, pops: pops, errors: errors,
-    identify: identify, setLayer: setLayer, openMenu: openMenu, closeMenu: closeMenu, closePop: closePop, goGmu: function (n) { digits = String(n); goGmu(); },
+    identify: identify, setLayer: setLayer, openMenu: openMenu, closeMenu: closeMenu, closePop: closePop, toggleLegend: toggleLegend, homeView: homeView, nextBase: function () { setBase(prefs.base + 1); renderLayerLine(); }, legendOn: function () { return !!prefs.legend; }, goGmu: function (n) { digits = String(n); goGmu(); },
     state: function () {
       var on = [], k;
       for (k in LAY) { if (LAY.hasOwnProperty(k) && LAY[k].on) { on.push(k + (LAY[k].index ? '' : '(loading)')); } }

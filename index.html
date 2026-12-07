@@ -6,6 +6,15 @@
 <title>Colorado Hunting Atlas | Andrew Haag</title>
 <link rel="stylesheet" href="lib/leaflet.css">
 <link rel="stylesheet" href="css/app.css">
+<meta name="description" content="Interactive 2026 Colorado big game hunting atlas: hunt units (GMUs), elk and mule deer habitat from CPW, land status and State Trust Land access. By Andrew Haag.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Colorado Hunting Atlas · 2026 Big Game">
+<meta property="og:description" content="Hunt units, elk and mule deer habitat, land status and State Trust Land access in one interactive map. By Andrew Haag.">
+<meta property="og:image" content="https://andrewjhaag.github.io/colorado-hunting-atlas/img/preview.jpg">
+<meta property="og:url" content="https://andrewjhaag.github.io/colorado-hunting-atlas/">
+<meta name="twitter:card" content="summary_large_image">
+<script>if(!/Web0S|webOS|SmartTV|NetCast/i.test(navigator.userAgent)){document.documentElement.className+=" web";}</script>
+<link rel="stylesheet" href="css/web.css">
 </head>
 <body>
 <div id="map"></div>
@@ -16,6 +25,7 @@
   <div id="sub">2026 Big Game &middot; by Andrew Haag</div>
   <div id="status">Loading&hellip;</div>
   <div id="layersbtn">Layers <span class="key">red</span></div>
+  <div id="webbtns" class="webonly"><span class="wbtn" id="legendbtn">Legend</span><span class="wbtn" id="basebtn">Basemap</span><span class="wbtn" id="homebtn">All of Colorado</span></div>
 </div>
 
 <div id="legend" class="panel"></div>
@@ -36,6 +46,7 @@
 </div>
 
 <div id="help" class="panel">
+  <span class="hi webonly"><b>Click or tap</b> the map for details &middot; <b>Layers</b> turns habitat, land and access layers on or off</span>
   <span class="hi"><b>Point &amp; click</b> the map for pop-ups</span>
   <span class="hi"><span class="key">OK</span> pop-up at the cross</span>
   <span class="hi"><span class="dot red"></span>layers</span>
@@ -50,5 +61,6 @@
 <script src="lib/leaflet.js"></script>
 <script src="lib/geojson-vt.js"></script>
 <script src="js/app.js"></script>
+<script src="js/web.js"></script>
 </body>
 </html>
